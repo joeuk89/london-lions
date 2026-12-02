@@ -1,0 +1,763 @@
+{
+  "gathered_at": "2026-12-02T08:24:28.739Z",
+  "season_opener": false,
+  "fixture": {
+    "id": "slb-championship-2026-27-0013",
+    "competition": "slb-championship-2026-27",
+    "first_seen": "2026-10-22",
+    "sequence": 1,
+    "source_id": "genius:2886240",
+    "source_url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/match/2886240/preview",
+    "opponent": "caledonia-gladiators",
+    "opponent_name": "Caledonia Gladiators",
+    "designated_home": true,
+    "tipoff": "2026-12-02T19:30:00.000Z",
+    "venue": {
+      "key": "genius:35248",
+      "name": "Copper Box Arena",
+      "address": "Queen Elizabeth Olympic Park, London E20 3HB",
+      "in_london": true,
+      "home_venue": true
+    },
+    "status": "scheduled",
+    "played": false,
+    "result": null,
+    "misses": 0,
+    "home": true,
+    "away": false,
+    "venue_change": false,
+    "updated": "2026-10-22",
+    "competition_name": "SLB Championship"
+  },
+  "lions": {
+    "name": "London Lions",
+    "record": {
+      "position": 1,
+      "won": 10,
+      "lost": 2
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Joel Scott",
+          "value": 11.1
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Thomas Kennedy",
+          "value": 4.9
+        }
+      ],
+      "assists": [
+        {
+          "name": "Devante Jones",
+          "value": 4
+        }
+      ],
+      "steals": [
+        {
+          "name": "Devante Jones",
+          "value": 1.5
+        }
+      ],
+      "threes": [
+        {
+          "name": "Landrius Horton",
+          "made": 1.7,
+          "attempted": 4.2
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-11-22T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Manchester Basketball",
+        "home": false,
+        "for": 96,
+        "against": 81
+      },
+      {
+        "date": "2026-11-20T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Sheffield Sharks",
+        "home": false,
+        "for": 83,
+        "against": 98
+      },
+      {
+        "date": "2026-11-17T19:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Siauliai",
+        "home": true,
+        "for": 68,
+        "against": 55
+      },
+      {
+        "date": "2026-11-13T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Surrey 89ers",
+        "home": true,
+        "for": 80,
+        "against": 77
+      },
+      {
+        "date": "2026-11-10T19:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Reyer Venice",
+        "home": true,
+        "for": 80,
+        "against": 76
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Joel Scott",
+        "position": "C/F",
+        "season": {
+          "pts": 11.1,
+          "reb": 4,
+          "ast": 1.7,
+          "min": 23
+        }
+      },
+      {
+        "number": 2,
+        "name": "Maxwell Lewis III",
+        "position": "F",
+        "season": {
+          "pts": 11,
+          "reb": 3.6,
+          "ast": 1.6,
+          "min": 20
+        }
+      },
+      {
+        "number": 3,
+        "name": "Devante Jones",
+        "position": "G",
+        "season": {
+          "pts": 8.8,
+          "reb": 1.3,
+          "ast": 4,
+          "min": 19
+        }
+      },
+      {
+        "number": 5,
+        "name": "Ade Adebayo",
+        "position": "F",
+        "season": {
+          "pts": 3.7,
+          "reb": 2,
+          "ast": 0.3,
+          "min": 12
+        }
+      },
+      {
+        "number": 6,
+        "name": "Morayo Soluade",
+        "position": "F",
+        "season": {
+          "pts": 2.4,
+          "reb": 2.1,
+          "ast": 3.9,
+          "min": 19
+        }
+      },
+      {
+        "number": 7,
+        "name": "Joshua O’Garro",
+        "position": "F",
+        "season": {
+          "pts": 6.9,
+          "reb": 4,
+          "ast": 0.8,
+          "min": 20
+        }
+      },
+      {
+        "number": 8,
+        "name": "Emilis Zibuda",
+        "position": "F",
+        "season": {
+          "pts": 2.3,
+          "reb": 1.5,
+          "ast": 0.4,
+          "min": 10
+        }
+      },
+      {
+        "number": 10,
+        "name": "Ethan Price",
+        "position": "C/F",
+        "season": {
+          "pts": 8.2,
+          "reb": 3.7,
+          "ast": 1,
+          "min": 19
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaden Latrell Shackelford",
+        "position": "G",
+        "season": {
+          "pts": 11.5,
+          "reb": 1,
+          "ast": 1,
+          "min": 20
+        }
+      },
+      {
+        "number": 21,
+        "name": "Aaryn Rai",
+        "position": "F",
+        "season": {
+          "pts": 3,
+          "reb": 4.5,
+          "ast": 2,
+          "min": 18
+        }
+      },
+      {
+        "number": 22,
+        "name": "Tarik Phillip",
+        "position": "G",
+        "season": {
+          "pts": 7.4,
+          "reb": 3.4,
+          "ast": 2.3,
+          "min": 20
+        }
+      },
+      {
+        "number": 23,
+        "name": "Landrius Horton",
+        "position": "F/G",
+        "season": {
+          "pts": 10.6,
+          "reb": 2.3,
+          "ast": 3.3,
+          "min": 24
+        }
+      },
+      {
+        "number": 31,
+        "name": "Deane Williams",
+        "position": "C/F",
+        "season": {
+          "pts": 8.4,
+          "reb": 3.8,
+          "ast": 1.1,
+          "min": 22
+        }
+      },
+      {
+        "number": 54,
+        "name": "Thomas Kennedy",
+        "position": "C",
+        "season": {
+          "pts": 10.8,
+          "reb": 4.9,
+          "ast": 1.7,
+          "min": 19
+        }
+      },
+      {
+        "number": 55,
+        "name": "Dominykas Grunkis",
+        "position": "G",
+        "season": {
+          "pts": 12,
+          "reb": 2,
+          "ast": 4,
+          "min": 25
+        }
+      }
+    ]
+  },
+  "opponent": {
+    "name": "Caledonia Gladiators",
+    "record": {
+      "position": 8,
+      "won": 4,
+      "lost": 6
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Al-Amir Dawes",
+          "value": 17.7
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Isiah Small",
+          "value": 9.9
+        }
+      ],
+      "assists": [
+        {
+          "name": "Terry Roberts",
+          "value": 4.4
+        }
+      ],
+      "steals": [
+        {
+          "name": "Al-Amir Dawes",
+          "value": 1.5
+        }
+      ],
+      "threes": [
+        {
+          "name": "Al-Amir Dawes",
+          "made": 2.9,
+          "attempted": 7.2
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-11-22",
+        "opponent_name": "Cheshire Phoenix",
+        "home": false,
+        "for": 92,
+        "against": 108,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-19",
+        "opponent_name": "Surrey 89ers",
+        "home": false,
+        "for": 86,
+        "against": 85,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-15",
+        "opponent_name": "Leicester Riders",
+        "home": true,
+        "for": 80,
+        "against": 91,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-08",
+        "opponent_name": "Liverpool Basketball",
+        "home": false,
+        "for": 93,
+        "against": 119,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-01",
+        "opponent_name": "Newcastle Eagles",
+        "home": true,
+        "for": 92,
+        "against": 99,
+        "competition_name": "SLB"
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 0,
+        "name": "Terry Roberts",
+        "position": "G",
+        "season": {
+          "pts": 11.5,
+          "reb": 3.9,
+          "ast": 4.4,
+          "min": 28
+        }
+      },
+      {
+        "number": 1,
+        "name": "Al-Amir Dawes",
+        "position": "G",
+        "season": {
+          "pts": 17.7,
+          "reb": 3.7,
+          "ast": 4.1,
+          "min": 29
+        }
+      },
+      {
+        "number": 2,
+        "name": "Taylan Andrew Ertekin",
+        "position": "G",
+        "season": {
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "min": 0
+        }
+      },
+      {
+        "number": 4,
+        "name": "Lewis Stevenson",
+        "position": "F"
+      },
+      {
+        "number": 5,
+        "name": "Jamie Adair",
+        "position": "F"
+      },
+      {
+        "number": 6,
+        "name": "Kyle Jimenez",
+        "position": "G",
+        "season": {
+          "pts": 2.5,
+          "reb": 2.8,
+          "ast": 2.9,
+          "min": 18
+        }
+      },
+      {
+        "number": 7,
+        "name": "Fraser Malcolm",
+        "position": "F",
+        "season": {
+          "pts": 5,
+          "reb": 1.7,
+          "ast": 0.3,
+          "min": 19
+        }
+      },
+      {
+        "number": 8,
+        "name": "Isiah Small",
+        "position": "F",
+        "season": {
+          "pts": 15.6,
+          "reb": 9.9,
+          "ast": 3.7,
+          "min": 32
+        }
+      },
+      {
+        "number": 10,
+        "name": "Braxton Williams",
+        "position": "F",
+        "season": {
+          "pts": 8.5,
+          "reb": 1.9,
+          "ast": 1,
+          "min": 21
+        }
+      },
+      {
+        "number": 11,
+        "name": "Zac Gattorna",
+        "position": "F",
+        "season": {
+          "pts": 7.3,
+          "reb": 3.5,
+          "ast": 0.6,
+          "min": 14
+        }
+      },
+      {
+        "number": 24,
+        "name": "Matthew Zona",
+        "position": "C",
+        "season": {
+          "pts": 6.3,
+          "reb": 5.8,
+          "ast": 2,
+          "min": 22
+        }
+      },
+      {
+        "number": 32,
+        "name": "Te'Jon Sawyer",
+        "position": "C",
+        "season": {
+          "pts": 4.9,
+          "reb": 3.2,
+          "ast": 1.1,
+          "min": 14
+        }
+      },
+      {
+        "number": 51,
+        "name": "Nino Satha",
+        "position": "G",
+        "season": {
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "min": 2
+        }
+      },
+      {
+        "number": 55,
+        "name": "Christian Keeling",
+        "position": "G",
+        "season": {
+          "pts": 14.4,
+          "reb": 4.4,
+          "ast": 1.2,
+          "min": 27
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "scope": "last-season",
+    "meetings": [
+      {
+        "date": "2026-04-03T18:30:00.000Z",
+        "competition_name": "SLB",
+        "home": true,
+        "venue_name": "Copper Box Arena",
+        "lions": 81,
+        "opponent": 68
+      },
+      {
+        "date": "2025-12-21T17:00:00.000Z",
+        "competition_name": "SLB",
+        "home": false,
+        "venue_name": "Playsport Arena",
+        "lions": 82,
+        "opponent": 74
+      },
+      {
+        "date": "2025-10-26T16:00:00.000Z",
+        "competition_name": "SLB",
+        "home": false,
+        "venue_name": "Playsport Arena",
+        "lions": 96,
+        "opponent": 51
+      },
+      {
+        "date": "2025-10-19T16:45:00.000Z",
+        "competition_name": "SLB",
+        "home": true,
+        "venue_name": "New City College Hackney",
+        "lions": 81,
+        "opponent": 73
+      }
+    ]
+  },
+  "table": {
+    "competition_name": "SLB Championship",
+    "rows": [
+      {
+        "team": "London Lions",
+        "played": 12,
+        "won": 10,
+        "lost": 2,
+        "points": 20
+      },
+      {
+        "team": "Newcastle Eagles",
+        "played": 12,
+        "won": 8,
+        "lost": 4,
+        "points": 16
+      },
+      {
+        "team": "Liverpool Basketball",
+        "played": 11,
+        "won": 6,
+        "lost": 5,
+        "points": 12
+      },
+      {
+        "team": "Bristol Flyers",
+        "played": 12,
+        "won": 6,
+        "lost": 6,
+        "points": 12
+      },
+      {
+        "team": "Cheshire Phoenix",
+        "played": 12,
+        "won": 6,
+        "lost": 6,
+        "points": 12
+      },
+      {
+        "team": "Sheffield Sharks",
+        "played": 9,
+        "won": 5,
+        "lost": 4,
+        "points": 10
+      },
+      {
+        "team": "Manchester Basketball",
+        "played": 12,
+        "won": 5,
+        "lost": 7,
+        "points": 10
+      },
+      {
+        "team": "Caledonia Gladiators",
+        "played": 10,
+        "won": 4,
+        "lost": 6,
+        "points": 8
+      },
+      {
+        "team": "Surrey 89ers",
+        "played": 9,
+        "won": 3,
+        "lost": 6,
+        "points": 6
+      },
+      {
+        "team": "Leicester Riders",
+        "played": 11,
+        "won": 2,
+        "lost": 9,
+        "points": 4
+      }
+    ]
+  },
+  "next": [
+    {
+      "tipoff": "2026-12-08T20:00:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "La Laguna Tenerife",
+      "home": false,
+      "venue_name": "Pabellon Santiago Martin",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-13T16:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Liverpool Basketball",
+      "home": false,
+      "venue_name": "M&S Bank Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-15T18:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Skyliners Frankfurt",
+      "home": false,
+      "venue_name": "Suwag Energie Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-18T19:30:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Manchester Basketball",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    }
+  ],
+  "data_sources": [
+    "gs-standings",
+    "gs-lions-roster",
+    "gs-opponent",
+    "gs-opponent-roster",
+    "gs-lions-stats",
+    "gs-opponent-stats",
+    "gs-schedule-49597",
+    "el-games",
+    "gs-41897-178239-schedule"
+  ],
+  "sources": {
+    "gs-standings": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "SLB Championship standings",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/standings"
+    },
+    "gs-lions-roster": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions roster",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/roster"
+    },
+    "gs-opponent": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Caledonia Gladiators summary",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178239"
+    },
+    "gs-opponent-roster": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Caledonia Gladiators roster",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178239/roster"
+    },
+    "gs-lions-stats": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions player statistics",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/statistics"
+    },
+    "gs-opponent-stats": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Caledonia Gladiators player statistics",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178239/statistics"
+    },
+    "gs-schedule-49597": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions SLB Championship fixtures and results",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/schedule"
+    },
+    "el-games": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup games",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+    },
+    "gs-41897-178239-schedule": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Caledonia Gladiators SLB Championship results, last season",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/41897/team/178239/schedule"
+    },
+    "club-1": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS NEXTGEN TEAM SET TO COMPETE IN VIENNA PRE-QUALIFIER TOURNAMENT",
+      "url": "https://www.thelondonlions.com/news/london-lions-nextgen-team-set-to-compete-in-vienna-pre-qualifier-tournament",
+      "published": "2026-11-24T12:00:00.000Z"
+    },
+    "opp-1": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Last Chance To Secure Introductory Ticket Prices",
+      "url": "https://caledoniagladiators.com/last-chance-to-secure-introductory-ticket-prices/",
+      "published": "2026-12-01T09:30:08.000Z"
+    },
+    "opp-2": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Seven Straight for the Unbeaten Gladiators",
+      "url": "https://caledoniagladiators.com/seven-straight-for-the-unbeaten-gladiators/",
+      "published": "2026-11-28T20:54:39.000Z"
+    },
+    "opp-3": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Tight contest slips away from Gladiators",
+      "url": "https://caledoniagladiators.com/tight-contest-slips-away-from-gladiators/",
+      "published": "2026-11-22T19:44:26.000Z"
+    },
+    "nr-1": {
+      "publisher": "Newham Recorder",
+      "title": "Horton leads the charge as London Lions roar past Manchester",
+      "url": "https://www.newhamrecorder.co.uk/sport/26753080.london-lions-beat-manchester-96-81-fiba-victory/?ref=rss",
+      "published": "2026-11-23T10:59:58.000Z"
+    },
+    "gn-1": {
+      "publisher": "Euroleague Basketball",
+      "title": "U18 Veolia Towers Hamburg - U18 London Lions | Vienna Pre-Qualifier | 2026-27 NextGen EuroLeague",
+      "url": "https://www.euroleaguebasketball.net/en/euroleague/videos/u18-veolia-towers-hamburg-u18-london-lions-vienna-pre-qualifier-2026-27-nextgen-euroleague/",
+      "published": "2026-11-29T20:12:32.000Z"
+    },
+    "gn-2": {
+      "publisher": "懂球帝",
+      "title": "Hamburg U18 rally from 14 down to beat London Lions 82-77, reach Paris Qualifier",
+      "url": "https://m.dongqiudi.com/en/news/292588",
+      "published": "2026-11-30T09:02:00.000Z"
+    },
+    "gn-3": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Caledonia Gladiators Roster Update | Scotland’s Only Super League Basketball Team",
+      "url": "https://caledoniagladiators.com/caledonia-gladiators-roster-update/",
+      "published": "2026-11-22T23:04:39.000Z"
+    }
+  }
+}
