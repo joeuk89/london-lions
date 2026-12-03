@@ -209,10 +209,10 @@ DTEND:20261202T213000Z
 SUMMARY:London Lions v Caledonia Gladiators (SLB Championship)
 LOCATION:Copper Box Arena\, Queen Elizabeth Olympic Park\, London E20 3HB
 DESCRIPTION:SLB Championship\nHome\nhttps://hosted.dcd.shared.geniussports.
- com/SLB/en/competition/49597/match/2886240/preview
+ com/SLB/en/competition/49597/match/2886240/boxscore
 STATUS:CONFIRMED
 URL:https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/mat
- ch/2886240/preview
+ ch/2886240/boxscore
 END:VEVENT
 BEGIN:VEVENT
 UID:slb-championship-2026-27-0015
@@ -346,6 +346,21 @@ DESCRIPTION:SLB Championship\nHome\nhttps://hosted.dcd.shared.geniussports.
 STATUS:CONFIRMED
 URL:https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/mat
  ch/2882567/preview
+END:VEVENT
+BEGIN:VEVENT
+UID:slb-championship-2026-27-0036
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:1
+DTSTART:20270316T193000Z
+DTEND:20270316T213000Z
+SUMMARY:London Lions v Manchester Basketball (SLB Championship)
+LOCATION:Copper Box Arena\, Queen Elizabeth Olympic Park\, London E20 3HB
+DESCRIPTION:SLB Championship\nHome\nhttps://hosted.dcd.shared.geniussports.
+ com/SLB/en/competition/49597/match/2963704/preview
+STATUS:CONFIRMED
+URL:https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/mat
+ ch/2963704/preview
 END:VEVENT
 BEGIN:VEVENT
 UID:slb-championship-2026-27-0027
