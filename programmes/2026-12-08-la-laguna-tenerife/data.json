@@ -1,0 +1,797 @@
+{
+  "gathered_at": "2026-12-08T08:17:41.329Z",
+  "season_opener": false,
+  "fixture": {
+    "id": "eurocup-2026-27-0006",
+    "competition": "eurocup-2026-27",
+    "first_seen": "2026-10-22",
+    "sequence": 1,
+    "source_id": "euroleague:U2026_133",
+    "source_url": "https://www.euroleaguebasketball.net/eurocup/game-center/2026/133/",
+    "opponent": "la-laguna-tenerife",
+    "opponent_name": "La Laguna Tenerife",
+    "designated_home": false,
+    "tipoff": "2026-12-08T20:00:00.000Z",
+    "venue": {
+      "key": "euroleague:AID1",
+      "name": "Pabellon Santiago Martin",
+      "address": "Calle Mercedes s/n, La Laguna, Tenerife, Spain",
+      "in_london": false,
+      "home_venue": false
+    },
+    "status": "scheduled",
+    "played": false,
+    "result": null,
+    "misses": 0,
+    "home": false,
+    "away": true,
+    "venue_change": false,
+    "updated": "2026-10-22",
+    "competition_name": "EuroCup"
+  },
+  "lions": {
+    "name": "London Lions",
+    "record": {
+      "position": 2,
+      "won": 5,
+      "lost": 3
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Joel Scott",
+          "value": 13.5
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Joel Scott",
+          "value": 5.6
+        }
+      ],
+      "assists": [
+        {
+          "name": "Tarik Phillip",
+          "value": 3.9
+        }
+      ],
+      "steals": [
+        {
+          "name": "Tarik Phillip",
+          "value": 1.4
+        }
+      ],
+      "threes": [
+        {
+          "name": "Landrius Horton",
+          "made": 1.2,
+          "attempted": 5.1
+        },
+        {
+          "name": "Devante Jones",
+          "made": 1.2,
+          "attempted": 2.8
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-02T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Caledonia Gladiators",
+        "home": true,
+        "for": 87,
+        "against": 76
+      },
+      {
+        "date": "2026-11-22T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Manchester Basketball",
+        "home": false,
+        "for": 96,
+        "against": 81
+      },
+      {
+        "date": "2026-11-20T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Sheffield Sharks",
+        "home": false,
+        "for": 83,
+        "against": 98
+      },
+      {
+        "date": "2026-11-17T19:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Siauliai",
+        "home": true,
+        "for": 68,
+        "against": 55
+      },
+      {
+        "date": "2026-11-13T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Surrey 89ers",
+        "home": true,
+        "for": 80,
+        "against": 77
+      }
+    ],
+    "highlights": [
+      {
+        "title": "LONDON LIONS DEFEAT CALEDONIA TO MOVE TO 11-2 IN SLB",
+        "url": "https://www.youtube.com/watch?v=oB4Bja3-17w",
+        "published": "2026-12-02T21:31:18.000Z"
+      }
+    ],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Joel Scott",
+        "position": "F",
+        "season": {
+          "pts": 13.5,
+          "reb": 5.6,
+          "ast": 1.5,
+          "min": 29
+        }
+      },
+      {
+        "number": 2,
+        "name": "Maxwell Lewis III",
+        "position": "F",
+        "season": {
+          "pts": 8.1,
+          "reb": 2.2,
+          "ast": 1.1,
+          "min": 15
+        }
+      },
+      {
+        "number": 3,
+        "name": "Devante Jones",
+        "position": "G",
+        "season": {
+          "pts": 12.2,
+          "reb": 2.8,
+          "ast": 3.3,
+          "min": 23
+        }
+      },
+      {
+        "number": 6,
+        "name": "Mo Soluade",
+        "position": "G",
+        "season": {
+          "pts": 2.5,
+          "reb": 2,
+          "ast": 3.3,
+          "min": 16
+        }
+      },
+      {
+        "number": 7,
+        "name": "Joshua O'Garro",
+        "position": "F",
+        "season": {
+          "pts": 3.6,
+          "reb": 5,
+          "ast": 0.4,
+          "min": 17
+        }
+      },
+      {
+        "number": 8,
+        "name": "Emilis Zibuda",
+        "position": "F"
+      },
+      {
+        "number": 10,
+        "name": "Ethan Price",
+        "position": "F",
+        "season": {
+          "pts": 5.5,
+          "reb": 2.6,
+          "ast": 0.8,
+          "min": 14
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaden Shackelford",
+        "position": "G"
+      },
+      {
+        "number": 21,
+        "name": "Aaryn Rai",
+        "position": "F"
+      },
+      {
+        "number": 22,
+        "name": "Tarik Phillip",
+        "position": "G",
+        "season": {
+          "pts": 9,
+          "reb": 2.3,
+          "ast": 3.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 23,
+        "name": "Landrius Horton",
+        "position": "G",
+        "season": {
+          "pts": 9,
+          "reb": 2.8,
+          "ast": 1.9,
+          "min": 26
+        }
+      },
+      {
+        "number": 31,
+        "name": "Deane Williams",
+        "position": "F",
+        "season": {
+          "pts": 4.5,
+          "reb": 4,
+          "ast": 0.4,
+          "min": 22
+        }
+      },
+      {
+        "number": 54,
+        "name": "Thomas Kennedy",
+        "position": "C",
+        "season": {
+          "pts": 11.2,
+          "reb": 5,
+          "ast": 0.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 55,
+        "name": "Dominykas Grunkis",
+        "position": "G"
+      }
+    ]
+  },
+  "opponent": {
+    "name": "La Laguna Tenerife",
+    "record": {
+      "position": 1,
+      "won": 7,
+      "lost": 1
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Kyle Guy",
+          "value": 14.4
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Tim Abromaitis",
+          "value": 4
+        }
+      ],
+      "assists": [
+        {
+          "name": "Bruno Fitipaldo ",
+          "value": 4
+        },
+        {
+          "name": "Kyle Guy",
+          "value": 4
+        }
+      ],
+      "steals": [
+        {
+          "name": "Bruno Fitipaldo ",
+          "value": 1.3
+        }
+      ],
+      "threes": [
+        {
+          "name": "Kyle Guy",
+          "made": 2.6,
+          "attempted": 6.6
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-11-17T16:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Turk Telekom Ankara",
+        "home": false,
+        "for": 91,
+        "against": 88
+      },
+      {
+        "date": "2026-11-11T16:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Siauliai",
+        "home": false,
+        "for": 86,
+        "against": 71
+      },
+      {
+        "date": "2026-11-05T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "U-BT Cluj-Napoca",
+        "home": true,
+        "for": 113,
+        "against": 73
+      },
+      {
+        "date": "2026-10-28T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Reyer Venice",
+        "home": true,
+        "for": 82,
+        "against": 80
+      },
+      {
+        "date": "2026-10-21T17:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Skyliners Frankfurt",
+        "home": false,
+        "for": 104,
+        "against": 94
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Bamba Tj ",
+        "position": "F",
+        "season": {
+          "pts": 8.8,
+          "reb": 3,
+          "ast": 1,
+          "min": 23
+        }
+      },
+      {
+        "number": 2,
+        "name": "Kyle Guy",
+        "position": "F",
+        "season": {
+          "pts": 14.4,
+          "reb": 1.5,
+          "ast": 4,
+          "min": 21
+        }
+      },
+      {
+        "number": 3,
+        "name": "Jaime Fernandez",
+        "position": "G",
+        "season": {
+          "pts": 10.1,
+          "reb": 1.2,
+          "ast": 2.6,
+          "min": 19
+        }
+      },
+      {
+        "number": 4,
+        "name": "Wesley Van Beck ",
+        "position": "F",
+        "season": {
+          "pts": 8.4,
+          "reb": 1.9,
+          "ast": 1.1,
+          "min": 16
+        }
+      },
+      {
+        "number": 6,
+        "name": "Bruno Fitipaldo ",
+        "position": "G",
+        "season": {
+          "pts": 4.4,
+          "reb": 1,
+          "ast": 4,
+          "min": 20
+        }
+      },
+      {
+        "number": 7,
+        "name": "Xabi Lopez-Arostegui",
+        "position": "F"
+      },
+      {
+        "number": 16,
+        "name": "Emilis Prekevicius",
+        "position": "F"
+      },
+      {
+        "number": 17,
+        "name": "Jaume Segui",
+        "position": "F"
+      },
+      {
+        "number": 19,
+        "name": "Giorgi Shermadini",
+        "position": "C",
+        "season": {
+          "pts": 11.6,
+          "reb": 3.4,
+          "ast": 1.4,
+          "min": 14
+        }
+      },
+      {
+        "number": 21,
+        "name": "Tim Abromaitis",
+        "position": "C",
+        "season": {
+          "pts": 6.2,
+          "reb": 4,
+          "ast": 1,
+          "min": 20
+        }
+      },
+      {
+        "number": 22,
+        "name": "Ethan Happ",
+        "position": "C",
+        "season": {
+          "pts": 8,
+          "reb": 3.2,
+          "ast": 1.8,
+          "min": 14
+        }
+      },
+      {
+        "number": 24,
+        "name": "Mohamed Sangare ",
+        "position": "F"
+      },
+      {
+        "number": 32,
+        "name": "Vince Hunter",
+        "position": "C",
+        "season": {
+          "pts": 12.5,
+          "reb": 3.6,
+          "ast": 0.8,
+          "min": 17
+        }
+      },
+      {
+        "number": 33,
+        "name": "Hector Alderete",
+        "position": "F",
+        "season": {
+          "pts": 1.6,
+          "reb": 1.6,
+          "ast": 0.2,
+          "min": 11
+        }
+      },
+      {
+        "number": 42,
+        "name": "Aaron Doornekamp",
+        "position": "F",
+        "season": {
+          "pts": 3.9,
+          "reb": 2.4,
+          "ast": 1.5,
+          "min": 15
+        }
+      },
+      {
+        "number": 47,
+        "name": "Arturs Kurucs",
+        "position": "G",
+        "season": {
+          "pts": 1.5,
+          "reb": 2.2,
+          "ast": 0.5,
+          "min": 11
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "scope": "this-season",
+    "meetings": [
+      {
+        "date": "2026-10-06T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "home": true,
+        "venue_name": "Copper Box Arena",
+        "lions": 89,
+        "opponent": 77
+      }
+    ]
+  },
+  "table": {
+    "competition_name": "EuroCup group B",
+    "rows": [
+      {
+        "team": "La Laguna Tenerife",
+        "played": 8,
+        "won": 7,
+        "lost": 1
+      },
+      {
+        "team": "London Lions",
+        "played": 8,
+        "won": 5,
+        "lost": 3
+      },
+      {
+        "team": "Reyer Venice",
+        "played": 8,
+        "won": 4,
+        "lost": 4
+      },
+      {
+        "team": "Maxima Roma",
+        "played": 8,
+        "won": 4,
+        "lost": 4
+      },
+      {
+        "team": "Turk Telekom Ankara",
+        "played": 8,
+        "won": 3,
+        "lost": 5
+      },
+      {
+        "team": "Siauliai",
+        "played": 8,
+        "won": 3,
+        "lost": 5
+      },
+      {
+        "team": "Skyliners Frankfurt",
+        "played": 8,
+        "won": 3,
+        "lost": 5
+      },
+      {
+        "team": "U-BT Cluj-Napoca",
+        "played": 8,
+        "won": 3,
+        "lost": 5
+      }
+    ]
+  },
+  "next": [
+    {
+      "tipoff": "2026-12-13T16:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Liverpool Basketball",
+      "home": false,
+      "venue_name": "M&S Bank Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-15T18:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Skyliners Frankfurt",
+      "home": false,
+      "venue_name": "Suwag Energie Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-18T19:30:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Manchester Basketball",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-20T14:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Surrey 89ers",
+      "home": false,
+      "venue_name": "Surrey Sports Park",
+      "venue_change": false
+    }
+  ],
+  "data_sources": [
+    "el-games",
+    "el-standings",
+    "el-stats",
+    "el-lions-roster",
+    "el-opponent-roster",
+    "gs-schedule-49597",
+    "yt-lions"
+  ],
+  "sources": {
+    "el-games": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup games",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+    },
+    "el-standings": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup standings after round 8",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/seasons/U2026/rounds/8/basicstandings"
+    },
+    "el-stats": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup player statistics",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/statistics/players/traditional?seasonMode=Single&seasonCode=U2026&statisticMode=PerGame&limit=1000"
+    },
+    "el-lions-roster": {
+      "publisher": "EuroLeague",
+      "title": "Lions roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/LLI/people"
+    },
+    "el-opponent-roster": {
+      "publisher": "EuroLeague",
+      "title": "La Laguna Tenerife roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/TNF/people"
+    },
+    "gs-schedule-49597": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions SLB Championship fixtures and results",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/schedule"
+    },
+    "club-1": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS AND ADE ADEBAYO PART WAYS",
+      "url": "https://www.thelondonlions.com/news/london-lions-and-ade-adebayo-part-ways",
+      "published": "2026-12-04T12:00:00.000Z"
+    },
+    "club-2": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS NEXT GEN FINISH RUNNERS-UP AT NEXT GEN EUROLEAGUE PRE-QUALIFIER",
+      "url": "https://www.thelondonlions.com/news/london-lions-next-gen-finish-runners-up-at-next-gen-euroleague-pre-qualifier",
+      "published": "2026-12-03T12:00:00.000Z"
+    },
+    "club-3": {
+      "publisher": "London Lions",
+      "title": "LIONS RETURN FROM FIBA BREAK WITH 87–76 HOME WIN OVER CALEDONIA",
+      "url": "https://www.thelondonlions.com/news/lions-return-from-fiba-break-with-87-76-home-win-over-caledonia",
+      "published": "2026-12-02T12:00:00.000Z"
+    },
+    "opp-1": {
+      "publisher": "La Laguna Tenerife",
+      "title": "Duelo en la cumbre de la Eurocup",
+      "url": "https://cbcanarias.net/2026/12/07/duelo-en-la-cumbre-de-la-eurocup/",
+      "published": "2026-12-07T13:53:08.000Z"
+    },
+    "opp-2": {
+      "publisher": "La Laguna Tenerife",
+      "title": "La Fundación CBC presenta al CD ADDIN como su proyecto One Team",
+      "url": "https://cbcanarias.net/2026/12/07/la-fundacion-cbc-presenta-al-cd-addin-como-su-proyecto-one-team/",
+      "published": "2026-12-07T13:25:01.000Z"
+    },
+    "opp-3": {
+      "publisher": "La Laguna Tenerife",
+      "title": "Héctor Alderete, embajador canarista en el programa One Team",
+      "url": "https://cbcanarias.net/2026/12/07/hector-alderete-embajador-canarista-en-el-programa-one-team/",
+      "published": "2026-12-07T11:45:37.000Z"
+    },
+    "opp-4": {
+      "publisher": "La Laguna Tenerife",
+      "title": "El Club promueve su recogida solidaria de alimentos",
+      "url": "https://cbcanarias.net/2026/12/06/el-club-refuerza-su-compromiso-solidario-con-la-tradicional-recogida-de-alimentos/",
+      "published": "2026-12-06T11:42:54.000Z"
+    },
+    "opp-5": {
+      "publisher": "La Laguna Tenerife",
+      "title": "Victoria muy solvente en el Barris Nord",
+      "url": "https://cbcanarias.net/2026/12/05/victoria-muy-solvente-en-el-barris-nord/",
+      "published": "2026-12-05T19:32:20.000Z"
+    },
+    "opp-6": {
+      "publisher": "La Laguna Tenerife",
+      "title": "El Fundación CBC cede ante un Casademont superior",
+      "url": "https://cbcanarias.net/2026/12/04/el-fundacion-cbc-cede-ante-un-casademont-superior/",
+      "published": "2026-12-04T21:16:16.000Z"
+    },
+    "opp-7": {
+      "publisher": "La Laguna Tenerife",
+      "title": "Reto de carácter en el Barris Nord",
+      "url": "https://cbcanarias.net/2026/12/04/reto-de-caracter-en-el-barris-nord/",
+      "published": "2026-12-04T13:19:53.000Z"
+    },
+    "opp-8": {
+      "publisher": "La Laguna Tenerife",
+      "title": "El filial recibe a un peligroso Casademont Zaragoza",
+      "url": "https://cbcanarias.net/2026/12/03/el-filial-recibe-a-un-peligroso-casademont-zaragoza/",
+      "published": "2026-12-03T10:35:22.000Z"
+    },
+    "opp-9": {
+      "publisher": "La Laguna Tenerife",
+      "title": "El CB Canarias, distinguido por el CIT de Santa Cruz de Tenerife",
+      "url": "https://cbcanarias.net/2026/12/03/el-cb-canarias-galardonado-por-el-cit-de-santa-cruz-de-tenerife/",
+      "published": "2026-12-03T09:17:42.000Z"
+    },
+    "opp-10": {
+      "publisher": "La Laguna Tenerife",
+      "title": "El Club, galardonado en la XXXIX Gala del Deporte por la APDT",
+      "url": "https://cbcanarias.net/2026/12/01/el-club-galardonado-en-la-xxxix-gala-del-deporte-por-la-apdt/",
+      "published": "2026-12-01T21:27:05.000Z"
+    },
+    "gn-1": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Gladiators Push London Lions All the Way in Road Defeat",
+      "url": "https://caledoniagladiators.com/gladiators-push-london-lions-all-the-way-in-road-defeat/",
+      "published": "2026-12-03T09:48:46.000Z"
+    },
+    "gn-2": {
+      "publisher": "懂球帝",
+      "title": "La Laguna Tenerife host London Lions in BKT EuroCup Round 9, chasing seventh straight win",
+      "url": "https://m.dongqiudi.com/en/news/355176",
+      "published": "2026-12-07T00:16:00.000Z"
+    },
+    "gn-3": {
+      "publisher": "懂球帝",
+      "title": "Jaime Fernández: CB Canarias must beat London Lions and live in the present",
+      "url": "https://m.dongqiudi.com/en/news/359042",
+      "published": "2026-12-07T13:19:00.000Z"
+    },
+    "gn-4": {
+      "publisher": "FC Barcelona",
+      "title": "La Laguna Tenerife 94-82 Barça: No luck",
+      "url": "https://www.fcbarcelona.com/en/basketball/first-team/news/4612790/la-laguna-tenerife-94-82-barca-no-luck",
+      "published": "2026-11-22T08:00:00.000Z"
+    },
+    "gn-5": {
+      "publisher": "懂球帝",
+      "title": "La Laguna Tenerife host Barcelona in Liga Endesa clash of 6-2 teams",
+      "url": "https://m.dongqiudi.com/en/news/220779",
+      "published": "2026-11-22T08:00:00.000Z"
+    },
+    "gn-6": {
+      "publisher": "Teneriffa News",
+      "title": "Basketball: La Laguna Tenerife v Skyliners Frankfurt",
+      "url": "https://www.teneriffa-news.com/en/events/tenerife-events/basketball-laguna-tenerife-v-skyliners",
+      "published": "2026-11-19T08:00:00.000Z"
+    },
+    "gn-7": {
+      "publisher": "Euroleague Basketball",
+      "title": "Turk Telekom Ankara-La Laguna Tenerife | Round 8 Highlights | 2026-27 BKT EuroCup",
+      "url": "https://www.euroleaguebasketball.net/fr/eurocup/videos/turk-telekom-ankara-la-laguna-tenerife-round-8-highlights-2026-27-bkt-eurocup/?feedId=615d79af52efa7ed8464ae34&title=Latest%20Videos",
+      "published": "2026-11-17T19:48:24.000Z"
+    },
+    "gn-8": {
+      "publisher": "ACB",
+      "title": "La Laguna Tenerife vs Barça Nov 22, 2026",
+      "url": "https://live.acb.com/en/partidos/la-laguna-tenerife-vs-barca-105454/estadisticas",
+      "published": "2026-11-22T08:00:00.000Z"
+    },
+    "gn-9": {
+      "publisher": "懂球帝",
+      "title": "La Laguna Tenerife beat Barça 94-82 as Guy scores 26 in fourth-quarter comeback",
+      "url": "https://m.dongqiudi.com/en/news/222840",
+      "published": "2026-11-22T08:00:00.000Z"
+    },
+    "gn-10": {
+      "publisher": "Teneriffa News",
+      "title": "Basketball: La Laguna Tenerife v Kids&Us Manresa",
+      "url": "https://www.teneriffa-news.com/en/events/tenerife-events/basketball-laguna-tenerife-v-kidsus",
+      "published": "2026-11-19T08:00:00.000Z"
+    },
+    "gn-11": {
+      "publisher": "懂球帝",
+      "title": "La Laguna Tenerife visit Força Lleida in Liga Endesa round 10, aiming to stay top three",
+      "url": "https://m.dongqiudi.com/en/news/312257",
+      "published": "2026-12-03T12:08:00.000Z"
+    },
+    "gn-12": {
+      "publisher": "懂球帝",
+      "title": "Kyle Guy scores 24 as La Laguna Tenerife beat iLerna Lleida 92-78",
+      "url": "https://m.dongqiudi.com/en/news/344739",
+      "published": "2026-12-05T19:47:00.000Z"
+    },
+    "yt-lions": {
+      "publisher": "YouTube",
+      "title": "London Lions channel feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBKv-7gkxC6kA-_yOB1JMiw"
+    }
+  }
+}
