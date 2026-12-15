@@ -1,0 +1,795 @@
+{
+  "gathered_at": "2026-12-15T08:21:24.479Z",
+  "season_opener": false,
+  "fixture": {
+    "id": "eurocup-2026-27-0005",
+    "competition": "eurocup-2026-27",
+    "first_seen": "2026-10-22",
+    "sequence": 1,
+    "source_id": "euroleague:U2026_152",
+    "source_url": "https://www.euroleaguebasketball.net/eurocup/game-center/2026/152/",
+    "opponent": "skyliners-frankfurt",
+    "opponent_name": "Skyliners Frankfurt",
+    "designated_home": false,
+    "tipoff": "2026-12-15T18:30:00.000Z",
+    "venue": {
+      "key": "euroleague:ATN1",
+      "name": "Suwag Energie Arena",
+      "address": "Silostrasse 46, Frankfurt am Main, Germany",
+      "in_london": false,
+      "home_venue": false
+    },
+    "status": "scheduled",
+    "played": false,
+    "result": null,
+    "misses": 0,
+    "home": false,
+    "away": true,
+    "venue_change": false,
+    "updated": "2026-10-22",
+    "competition_name": "EuroCup"
+  },
+  "lions": {
+    "name": "London Lions",
+    "record": {
+      "position": 4,
+      "won": 5,
+      "lost": 4
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Joel Scott",
+          "value": 14.1
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Joel Scott",
+          "value": 5.4
+        }
+      ],
+      "assists": [
+        {
+          "name": "Tarik Phillip",
+          "value": 3.9
+        }
+      ],
+      "steals": [
+        {
+          "name": "Tarik Phillip",
+          "value": 1.4
+        }
+      ],
+      "threes": [
+        {
+          "name": "Landrius Horton",
+          "made": 1.2,
+          "attempted": 5.2
+        },
+        {
+          "name": "Devante Jones",
+          "made": 1.2,
+          "attempted": 2.8
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-13T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Liverpool Basketball",
+        "home": false,
+        "for": 81,
+        "against": 92
+      },
+      {
+        "date": "2026-12-08T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "La Laguna Tenerife",
+        "home": false,
+        "for": 69,
+        "against": 90
+      },
+      {
+        "date": "2026-12-02T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Caledonia Gladiators",
+        "home": true,
+        "for": 87,
+        "against": 76
+      },
+      {
+        "date": "2026-11-22T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Manchester Basketball",
+        "home": false,
+        "for": 96,
+        "against": 81
+      },
+      {
+        "date": "2026-11-20T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Sheffield Sharks",
+        "home": false,
+        "for": 83,
+        "against": 98
+      }
+    ],
+    "highlights": [
+      {
+        "title": "LIONS LOSE TO LIVERPOOL ON THE ROAD AS SLB RACE INTENSIFIES",
+        "url": "https://www.youtube.com/watch?v=2dHhmikJpi8",
+        "published": "2026-12-13T20:21:51.000Z"
+      },
+      {
+        "title": "DEPLETED LIONS FALL TO TENERIFE ON THE ROAD",
+        "url": "https://www.youtube.com/watch?v=_PXjCMm7Qb4",
+        "published": "2026-12-09T00:15:25.000Z"
+      }
+    ],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Joel Scott",
+        "position": "F",
+        "season": {
+          "pts": 14.1,
+          "reb": 5.4,
+          "ast": 1.3,
+          "min": 30
+        }
+      },
+      {
+        "number": 2,
+        "name": "Maxwell Lewis III",
+        "position": "F",
+        "season": {
+          "pts": 8.1,
+          "reb": 2.6,
+          "ast": 1.2,
+          "min": 16
+        }
+      },
+      {
+        "number": 3,
+        "name": "Devante Jones",
+        "position": "G",
+        "season": {
+          "pts": 12.2,
+          "reb": 2.8,
+          "ast": 3.3,
+          "min": 23
+        }
+      },
+      {
+        "number": 6,
+        "name": "Mo Soluade",
+        "position": "G",
+        "season": {
+          "pts": 2.5,
+          "reb": 2,
+          "ast": 3.3,
+          "min": 16
+        }
+      },
+      {
+        "number": 7,
+        "name": "Joshua O'Garro",
+        "position": "F",
+        "season": {
+          "pts": 3.7,
+          "reb": 4.8,
+          "ast": 0.3,
+          "min": 17
+        }
+      },
+      {
+        "number": 8,
+        "name": "Emilis Zibuda",
+        "position": "F"
+      },
+      {
+        "number": 10,
+        "name": "Ethan Price",
+        "position": "F",
+        "season": {
+          "pts": 5.3,
+          "reb": 2.9,
+          "ast": 0.8,
+          "min": 14
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaden Shackelford",
+        "position": "G"
+      },
+      {
+        "number": 21,
+        "name": "Aaryn Rai",
+        "position": "F"
+      },
+      {
+        "number": 22,
+        "name": "Tarik Phillip",
+        "position": "G",
+        "season": {
+          "pts": 9,
+          "reb": 2.3,
+          "ast": 3.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 23,
+        "name": "Landrius Horton",
+        "position": "G",
+        "season": {
+          "pts": 9,
+          "reb": 2.7,
+          "ast": 2.6,
+          "min": 27
+        }
+      },
+      {
+        "number": 31,
+        "name": "Deane Williams",
+        "position": "F",
+        "season": {
+          "pts": 4.6,
+          "reb": 3.7,
+          "ast": 0.4,
+          "min": 21
+        }
+      },
+      {
+        "number": 54,
+        "name": "Thomas Kennedy",
+        "position": "C",
+        "season": {
+          "pts": 11.6,
+          "reb": 5,
+          "ast": 0.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 55,
+        "name": "Dominykas Grunkis",
+        "position": "G"
+      }
+    ]
+  },
+  "opponent": {
+    "name": "Skyliners Frankfurt",
+    "record": {
+      "position": 5,
+      "won": 4,
+      "lost": 5
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Judah Mintz",
+          "value": 19.7
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Race Thompson",
+          "value": 5.8
+        }
+      ],
+      "assists": [
+        {
+          "name": "Judah Mintz",
+          "value": 3.9
+        }
+      ],
+      "steals": [
+        {
+          "name": "Radii Caisin",
+          "value": 1.4
+        }
+      ],
+      "threes": [
+        {
+          "name": "Isaiah Swope",
+          "made": 2.1,
+          "attempted": 5.3
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-08T16:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Siauliai",
+        "home": false,
+        "for": 92,
+        "against": 85
+      },
+      {
+        "date": "2026-11-18T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Reyer Venice",
+        "home": true,
+        "for": 97,
+        "against": 107
+      },
+      {
+        "date": "2026-11-12T19:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Maxima Roma",
+        "home": true,
+        "for": 89,
+        "against": 113
+      },
+      {
+        "date": "2026-11-04T16:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Turk Telekom Ankara",
+        "home": false,
+        "for": 78,
+        "against": 98
+      },
+      {
+        "date": "2026-10-27T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "U-BT Cluj-Napoca",
+        "home": true,
+        "for": 113,
+        "against": 97
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 0,
+        "name": "Jamie Edoka",
+        "position": "G",
+        "season": {
+          "pts": 1.2,
+          "reb": 0.9,
+          "ast": 0.5,
+          "min": 9
+        }
+      },
+      {
+        "number": 1,
+        "name": "Isaiah Swope",
+        "position": "G",
+        "season": {
+          "pts": 11.4,
+          "reb": 1.8,
+          "ast": 2,
+          "min": 19
+        }
+      },
+      {
+        "number": 3,
+        "name": "Julius Messer",
+        "position": "F"
+      },
+      {
+        "number": 4,
+        "name": "Nahiem Alleyne",
+        "position": "G",
+        "season": {
+          "pts": 5,
+          "reb": 1.7,
+          "ast": 1.2,
+          "min": 19
+        }
+      },
+      {
+        "number": 5,
+        "name": "Race Thompson",
+        "position": "C",
+        "season": {
+          "pts": 12.3,
+          "reb": 5.8,
+          "ast": 1,
+          "min": 22
+        }
+      },
+      {
+        "number": 6,
+        "name": "Moses Poelking",
+        "position": "C"
+      },
+      {
+        "number": 8,
+        "name": "William Christmas",
+        "position": "G",
+        "season": {
+          "pts": 7.7,
+          "reb": 3.7,
+          "ast": 1.9,
+          "min": 19
+        }
+      },
+      {
+        "number": 10,
+        "name": "Judah Mintz",
+        "position": "G",
+        "season": {
+          "pts": 19.7,
+          "reb": 1.7,
+          "ast": 3.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 13,
+        "name": "Ivan Crnjac",
+        "position": "F"
+      },
+      {
+        "number": 14,
+        "name": "Dusan Nikolic",
+        "position": "G"
+      },
+      {
+        "number": 15,
+        "name": "Radii Caisin",
+        "position": "F",
+        "season": {
+          "pts": 6.7,
+          "reb": 3,
+          "ast": 0.8,
+          "min": 20
+        }
+      },
+      {
+        "number": 19,
+        "name": "Till Pape",
+        "position": "F",
+        "season": {
+          "pts": 10,
+          "reb": 4.6,
+          "ast": 1,
+          "min": 22
+        }
+      },
+      {
+        "number": 21,
+        "name": "Maximilian Peters",
+        "position": "F"
+      },
+      {
+        "number": 22,
+        "name": "Thomas Klepeisz",
+        "position": "G",
+        "season": {
+          "pts": 5.4,
+          "reb": 1,
+          "ast": 2.1,
+          "min": 15
+        }
+      },
+      {
+        "number": 24,
+        "name": "Lenny Benczak",
+        "position": "G"
+      },
+      {
+        "number": 25,
+        "name": "Jacob Knauf",
+        "position": "C",
+        "season": {
+          "pts": 4.3,
+          "reb": 2.1,
+          "ast": 0.3,
+          "min": 13
+        }
+      },
+      {
+        "number": 35,
+        "name": "Roman Bedime",
+        "position": "C",
+        "season": {
+          "pts": 5.3,
+          "reb": 3.7,
+          "ast": 0.4,
+          "min": 14
+        }
+      },
+      {
+        "number": 44,
+        "name": "Lukas Smazak",
+        "position": "G"
+      },
+      {
+        "number": 51,
+        "name": "Ryan Arcidiacono",
+        "position": "G",
+        "season": {
+          "pts": 4.7,
+          "reb": 2.3,
+          "ast": 2.8,
+          "min": 15
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "scope": "this-season",
+    "meetings": [
+      {
+        "date": "2026-10-15T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "home": true,
+        "venue_name": "Copper Box Arena",
+        "lions": 76,
+        "opponent": 81
+      }
+    ]
+  },
+  "table": {
+    "competition_name": "EuroCup group B",
+    "rows": [
+      {
+        "team": "La Laguna Tenerife",
+        "played": 9,
+        "won": 8,
+        "lost": 1
+      },
+      {
+        "team": "Reyer Venice",
+        "played": 9,
+        "won": 5,
+        "lost": 4
+      },
+      {
+        "team": "Maxima Roma",
+        "played": 9,
+        "won": 5,
+        "lost": 4
+      },
+      {
+        "team": "London Lions",
+        "played": 9,
+        "won": 5,
+        "lost": 4
+      },
+      {
+        "team": "Skyliners Frankfurt",
+        "played": 9,
+        "won": 4,
+        "lost": 5
+      },
+      {
+        "team": "Turk Telekom Ankara",
+        "played": 9,
+        "won": 3,
+        "lost": 6
+      },
+      {
+        "team": "Siauliai",
+        "played": 9,
+        "won": 3,
+        "lost": 6
+      },
+      {
+        "team": "U-BT Cluj-Napoca",
+        "played": 9,
+        "won": 3,
+        "lost": 6
+      }
+    ]
+  },
+  "next": [
+    {
+      "tipoff": "2026-12-18T19:30:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Manchester Basketball",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-20T14:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Surrey 89ers",
+      "home": false,
+      "venue_name": "Surrey Sports Park",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-23T19:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "U-BT Cluj-Napoca",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-29T16:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Turk Telekom Ankara",
+      "home": false,
+      "venue_name": "Ankara Spor Salonu",
+      "venue_change": false
+    }
+  ],
+  "data_sources": [
+    "el-games",
+    "el-standings",
+    "el-stats",
+    "el-lions-roster",
+    "el-opponent-roster",
+    "gs-schedule-49597",
+    "yt-lions"
+  ],
+  "sources": {
+    "el-games": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup games",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+    },
+    "el-standings": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup standings after round 9",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/seasons/U2026/rounds/9/basicstandings"
+    },
+    "el-stats": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup player statistics",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/statistics/players/traditional?seasonMode=Single&seasonCode=U2026&statisticMode=PerGame&limit=1000"
+    },
+    "el-lions-roster": {
+      "publisher": "EuroLeague",
+      "title": "Lions roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/LLI/people"
+    },
+    "el-opponent-roster": {
+      "publisher": "EuroLeague",
+      "title": "Skyliners Frankfurt roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/FRA/people"
+    },
+    "gs-schedule-49597": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions SLB Championship fixtures and results",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/schedule"
+    },
+    "club-1": {
+      "publisher": "London Lions",
+      "title": "LIONS FALL 92–81 AT LIVERPOOL AS HOSTS’ LATE SHOOTING PROVES DECISIVE",
+      "url": "https://www.thelondonlions.com/news/lions-fall-92-81-at-liverpool-as-hosts-late-shooting-proves-decisive",
+      "published": "2026-12-13T12:00:00.000Z"
+    },
+    "club-2": {
+      "publisher": "London Lions",
+      "title": "LIONS FALL 72–66 AT NEWCASTLE DESPITE LATE COMEBACK ATTEMPT",
+      "url": "https://www.thelondonlions.com/news/lions-fall-72-66-at-newcastle-despite-late-comeback-attempt",
+      "published": "2026-12-12T12:00:00.000Z"
+    },
+    "club-3": {
+      "publisher": "London Lions",
+      "title": "LIONS FALL TO TENERIFE ON THE ROAD IN EUROCUP",
+      "url": "https://www.thelondonlions.com/news/lions-fall-to-tenerife-on-the-road-in-eurocup",
+      "published": "2026-12-08T12:00:00.000Z"
+    },
+    "hf-1": {
+      "publisher": "Hoopsfix",
+      "title": "Hoopsfix Elite take the UK's best U23s to Paris for Le Clash",
+      "url": "https://www.hoopsfix.com/p/hoopsfix-elite-le-clash-paris-highlights",
+      "published": "2026-12-14T12:12:44.000Z"
+    },
+    "opp-1": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "U17 sammelt wertvolle internationale Erfahrungen beim EYBL-Auftakt in Lettland",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/u17-sammelt-wertvolle-internationale-erfahrungen-beim-eybl-auftakt-in-lettland",
+      "published": "2026-12-14T13:27:27.000Z"
+    },
+    "opp-2": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "JBBL: Aufholjagd von Team Frankfurt bleibt unbelohnt",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/jbbl-aufholjagd-von-team-frankfurt-bleibt-unbelohnt",
+      "published": "2026-12-14T12:51:45.000Z"
+    },
+    "opp-3": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "SKYLINERS empfangen London zum richtungsweisenden EuroCup-Duell",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/skyliners-empfangen-london-zum-richtungsweisenden-eurocup-duell",
+      "published": "2026-12-14T09:16:57.000Z"
+    },
+    "opp-4": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "3X3 SKYLINERS beenden World Tour Saison 2026 in Rio de Janeiro",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/3x3-skyliners-beenden-world-tour-saison-2026-in-rio-de-janeiro",
+      "published": "2026-12-14T08:27:36.000Z"
+    },
+    "opp-5": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "RADII CAISIN IST EUER MVP GEGEN BONN",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/radii-caisin-ist-euer-mvp-gegen-bonn",
+      "published": "2026-12-13T13:46:02.000Z"
+    },
+    "opp-6": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "Final Four gesichert! SKYLINERS beenden Heimserie der Bonner und ziehen ins Halbfinale des Netto BBL Pokals ein",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/final-four-gesichert-skyliners-beenden-heimserie-der-bonner-und-ziehen-ins-halbfinale-des-netto-bbl-pokals-ein",
+      "published": "2026-12-12T20:48:24.000Z"
+    },
+    "opp-7": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "Dominanter Heimsieg! Juniors schlagen FC Bayern Basketball II im BCM",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/dominanter-heimsieg-juniors-schlagen-fc-bayern-basketball-ii-im-bcm",
+      "published": "2026-12-12T13:02:38.000Z"
+    },
+    "opp-8": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "Mit Siegesserie im Rücken: SKYLINERS wollen in Bonn ins Netto Final Four einziehen",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/mit-siegesserie-im-ruecken-skyliners-wollen-in-bonn-ins-netto-final-four-einziehen",
+      "published": "2026-12-11T07:11:09.000Z"
+    },
+    "opp-9": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "Heimspiel gegen den FC Bayern: Juniors wollen zurück in die Erfolgsspur",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/heimspiel-gegen-den-fc-bayern-juniors-wollen-zurueck-in-die-erfolgsspur",
+      "published": "2026-12-10T15:27:53.000Z"
+    },
+    "opp-10": {
+      "publisher": "Skyliners Frankfurt",
+      "title": "JBBL: Team Frankfurt reist zu den Rhein-Neckar Metropolitans",
+      "url": "https://www.frankfurt-skyliners.de/news-service/details/team-frankfurt-reist-zu-den-rhein-neckar-metropolitans",
+      "published": "2026-12-10T09:17:39.000Z"
+    },
+    "nr-1": {
+      "publisher": "Newham Recorder",
+      "title": "Liverpool's three-point shooting proves costly for London Lions",
+      "url": "https://www.newhamrecorder.co.uk/sport/26815129.london-lions-lose-92-81-liverpool-basketball-slb-clash/?ref=rss",
+      "published": "2026-12-14T10:10:45.000Z"
+    },
+    "gn-1": {
+      "publisher": "Flashscore.com",
+      "title": "Liverpool - London Lions 92-81",
+      "url": "https://www.flashscore.com/match/basketball/liverpool-SMATsK2F/london-lions-2L6k5Rg4/",
+      "published": "2026-12-13T19:34:47.000Z"
+    },
+    "gn-2": {
+      "publisher": "NBA.com",
+      "title": "London Lions vs Portland Trail Blazers Oct 12, 2026 Game Details",
+      "url": "https://www.nba.com/blazers/game/0012600042-lions-vs-blazers-portland-or-10-12-2026/event-details",
+      "published": "2026-12-10T08:00:00.000Z"
+    },
+    "gn-3": {
+      "publisher": "Euroleague Basketball",
+      "title": "La Laguna Tenerife - London Lions | Round 9 Highlights | 2026-27 BKT EuroCup",
+      "url": "https://www.euroleaguebasketball.net/news/la-laguna-tenerife-london-lions-round-9-highlights-2026-27-bkt-eurocup/",
+      "published": "2026-12-08T22:22:04.000Z"
+    },
+    "gn-4": {
+      "publisher": "懂球帝",
+      "title": "Van Beck's 16 points help La Laguna Tenerife rout London Lions 90-69",
+      "url": "https://m.dongqiudi.com/en/news/373566",
+      "published": "2026-12-09T03:48:00.000Z"
+    },
+    "gn-5": {
+      "publisher": "basketballsphere.com",
+      "title": "Frankfurt vs London Lions Prediction & Odds: EuroCup, December 15, 2026",
+      "url": "https://basketballsphere.com/en/frankfurt-vs-london-lions-prediction-odds-eurocup-december-15-2026/",
+      "published": "2026-12-14T16:11:39.000Z"
+    },
+    "gn-6": {
+      "publisher": "Euroleague Basketball",
+      "title": "Siauliai Basketball - Skyliners Frankfurt | Round 9 Highlights | 2026-27 BKT EuroCup",
+      "url": "https://www.euroleaguebasketball.net/news/siauliai-basketball-skyliners-frankfurt-round-9-highlights-2026-27-bkt-eurocup/",
+      "published": "2026-12-08T19:08:53.000Z"
+    },
+    "gn-7": {
+      "publisher": "懂球帝",
+      "title": "Skyliners Frankfurt beat Baskets Bonn 99:82 to reach BBL-Pokal Final Four",
+      "url": "https://m.dongqiudi.com/en/news/410289",
+      "published": "2026-12-12T20:47:00.000Z"
+    },
+    "yt-lions": {
+      "publisher": "YouTube",
+      "title": "London Lions channel feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBKv-7gkxC6kA-_yOB1JMiw"
+    }
+  }
+}
