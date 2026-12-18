@@ -1,0 +1,782 @@
+{
+  "gathered_at": "2026-12-18T08:15:30.928Z",
+  "season_opener": false,
+  "fixture": {
+    "id": "slb-championship-2026-27-0015",
+    "competition": "slb-championship-2026-27",
+    "first_seen": "2026-10-22",
+    "sequence": 1,
+    "source_id": "genius:2882510",
+    "source_url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/match/2882510/preview",
+    "opponent": "manchester-basketball",
+    "opponent_name": "Manchester Basketball",
+    "designated_home": true,
+    "tipoff": "2026-12-18T19:30:00.000Z",
+    "venue": {
+      "key": "genius:35248",
+      "name": "Copper Box Arena",
+      "address": "Queen Elizabeth Olympic Park, London E20 3HB",
+      "in_london": true,
+      "home_venue": true
+    },
+    "status": "scheduled",
+    "played": false,
+    "result": null,
+    "misses": 0,
+    "home": true,
+    "away": false,
+    "venue_change": false,
+    "updated": "2026-10-22",
+    "competition_name": "SLB Championship"
+  },
+  "lions": {
+    "name": "London Lions",
+    "record": {
+      "position": 1,
+      "won": 11,
+      "lost": 3
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Maxwell Lewis III",
+          "value": 12.2
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Thomas Kennedy",
+          "value": 5.1
+        }
+      ],
+      "assists": [
+        {
+          "name": "Devante Jones",
+          "value": 4
+        }
+      ],
+      "steals": [
+        {
+          "name": "Devante Jones",
+          "value": 1.5
+        }
+      ],
+      "threes": [
+        {
+          "name": "Landrius Horton",
+          "made": 1.6,
+          "attempted": 4.2
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-15T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Skyliners Frankfurt",
+        "home": false,
+        "for": 89,
+        "against": 88
+      },
+      {
+        "date": "2026-12-13T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Liverpool Basketball",
+        "home": false,
+        "for": 81,
+        "against": 92
+      },
+      {
+        "date": "2026-12-08T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "La Laguna Tenerife",
+        "home": false,
+        "for": 69,
+        "against": 90
+      },
+      {
+        "date": "2026-12-02T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Caledonia Gladiators",
+        "home": true,
+        "for": 87,
+        "against": 76
+      },
+      {
+        "date": "2026-11-22T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Manchester Basketball",
+        "home": false,
+        "for": 96,
+        "against": 81
+      }
+    ],
+    "highlights": [
+      {
+        "title": "LIONS GET THE HUGE ROAD WIN TO REMAIN IN THE PLAYOFF PICTURE",
+        "url": "https://www.youtube.com/watch?v=ROeowRs-p88",
+        "published": "2026-12-15T22:54:05.000Z"
+      },
+      {
+        "title": "LIONS LOSE TO LIVERPOOL ON THE ROAD AS SLB RACE INTENSIFIES",
+        "url": "https://www.youtube.com/watch?v=2dHhmikJpi8",
+        "published": "2026-12-13T20:21:51.000Z"
+      }
+    ],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Joel Scott",
+        "position": "C/F",
+        "season": {
+          "pts": 11.8,
+          "reb": 4.3,
+          "ast": 1.8,
+          "min": 23
+        }
+      },
+      {
+        "number": 2,
+        "name": "Maxwell Lewis III",
+        "position": "F",
+        "season": {
+          "pts": 12.2,
+          "reb": 3.8,
+          "ast": 1.9,
+          "min": 21
+        }
+      },
+      {
+        "number": 3,
+        "name": "Devante Jones",
+        "position": "G",
+        "season": {
+          "pts": 8.8,
+          "reb": 1.3,
+          "ast": 4,
+          "min": 19
+        }
+      },
+      {
+        "number": 6,
+        "name": "Morayo Soluade",
+        "position": "F",
+        "season": {
+          "pts": 2.3,
+          "reb": 2,
+          "ast": 3.9,
+          "min": 19
+        }
+      },
+      {
+        "number": 7,
+        "name": "Joshua O’Garro",
+        "position": "F",
+        "season": {
+          "pts": 6.1,
+          "reb": 4.4,
+          "ast": 0.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 8,
+        "name": "Emilis Zibuda",
+        "position": "F",
+        "season": {
+          "pts": 2.7,
+          "reb": 1.2,
+          "ast": 0.3,
+          "min": 10
+        }
+      },
+      {
+        "number": 10,
+        "name": "Ethan Price",
+        "position": "C/F",
+        "season": {
+          "pts": 9.9,
+          "reb": 4.1,
+          "ast": 1.1,
+          "min": 20
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaden Latrell Shackelford",
+        "position": "G",
+        "season": {
+          "pts": 8.3,
+          "reb": 1.3,
+          "ast": 1.3,
+          "min": 16
+        }
+      },
+      {
+        "number": 21,
+        "name": "Aaryn Rai",
+        "position": "F",
+        "season": {
+          "pts": 3,
+          "reb": 4.5,
+          "ast": 2,
+          "min": 18
+        }
+      },
+      {
+        "number": 22,
+        "name": "Tarik Phillip",
+        "position": "G",
+        "season": {
+          "pts": 7.4,
+          "reb": 3.4,
+          "ast": 2.3,
+          "min": 20
+        }
+      },
+      {
+        "number": 23,
+        "name": "Landrius Horton",
+        "position": "F/G",
+        "season": {
+          "pts": 9.7,
+          "reb": 2.8,
+          "ast": 3.8,
+          "min": 24
+        }
+      },
+      {
+        "number": 31,
+        "name": "Deane Williams",
+        "position": "C/F",
+        "season": {
+          "pts": 9.1,
+          "reb": 3.3,
+          "ast": 1.3,
+          "min": 23
+        }
+      },
+      {
+        "number": 54,
+        "name": "Thomas Kennedy",
+        "position": "C",
+        "season": {
+          "pts": 10.6,
+          "reb": 5.1,
+          "ast": 1.4,
+          "min": 20
+        }
+      },
+      {
+        "number": 55,
+        "name": "Dominykas Grunkis",
+        "position": "G",
+        "season": {
+          "pts": 6.5,
+          "reb": 1.5,
+          "ast": 3,
+          "min": 18
+        }
+      }
+    ]
+  },
+  "opponent": {
+    "name": "Manchester Basketball",
+    "record": {
+      "position": 7,
+      "won": 6,
+      "lost": 8
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Keon Thompson Jr",
+          "value": 17.5
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Keon Thompson Jr",
+          "value": 4.5
+        }
+      ],
+      "assists": [
+        {
+          "name": "Luke Nelson",
+          "value": 6.4
+        }
+      ],
+      "steals": [
+        {
+          "name": "Jordan Johnson",
+          "value": 1.5
+        }
+      ],
+      "threes": [
+        {
+          "name": "Luke Nelson",
+          "made": 1.6,
+          "attempted": 4.5
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-13",
+        "opponent_name": "Surrey 89ers",
+        "home": true,
+        "for": 89,
+        "against": 94,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-12-04",
+        "opponent_name": "Caledonia Gladiators",
+        "home": false,
+        "for": 94,
+        "against": 82,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent_name": "London Lions",
+        "home": true,
+        "for": 81,
+        "against": 96,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-15",
+        "opponent_name": "Bristol Flyers",
+        "home": true,
+        "for": 84,
+        "against": 86,
+        "competition_name": "SLB"
+      },
+      {
+        "date": "2026-11-06",
+        "opponent_name": "Cheshire Phoenix",
+        "home": true,
+        "for": 90,
+        "against": 93,
+        "competition_name": "SLB"
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Jonathan Brown",
+        "position": "G",
+        "season": {
+          "pts": 8.3,
+          "reb": 2.5,
+          "ast": 1.2,
+          "min": 19
+        }
+      },
+      {
+        "number": 2,
+        "name": "Elijah Walsh",
+        "position": "G",
+        "season": {
+          "pts": 1.7,
+          "reb": 1,
+          "ast": 0.3,
+          "min": 5
+        }
+      },
+      {
+        "number": 3,
+        "name": "Ciaran Sandy",
+        "position": "F",
+        "season": {
+          "pts": 5.8,
+          "reb": 3,
+          "ast": 0.6,
+          "min": 20
+        }
+      },
+      {
+        "number": 5,
+        "name": "Keon Thompson Jr",
+        "position": "G",
+        "season": {
+          "pts": 17.5,
+          "reb": 4.5,
+          "ast": 3.1,
+          "min": 30
+        }
+      },
+      {
+        "number": 6,
+        "name": "Luke Nelson",
+        "position": "G",
+        "season": {
+          "pts": 13.2,
+          "reb": 3.9,
+          "ast": 6.4,
+          "min": 29
+        }
+      },
+      {
+        "number": 7,
+        "name": "Brandon Mitchell-Day",
+        "position": "F",
+        "season": {
+          "pts": 8.6,
+          "reb": 4.4,
+          "ast": 1.6,
+          "min": 21
+        }
+      },
+      {
+        "number": 9,
+        "name": "Kaiyem Cleary",
+        "position": "G",
+        "season": {
+          "pts": 9.4,
+          "reb": 3.6,
+          "ast": 0.6,
+          "min": 17
+        }
+      },
+      {
+        "number": 11,
+        "name": "Jordan Johnson",
+        "position": "G",
+        "season": {
+          "pts": 11.3,
+          "reb": 1.8,
+          "ast": 3.4,
+          "min": 24
+        }
+      },
+      {
+        "number": 12,
+        "name": "Chandler Piggé",
+        "position": "G",
+        "season": {
+          "pts": 6.5,
+          "reb": 3.9,
+          "ast": 2.3,
+          "min": 22
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaydon Kayne Henry McCalla",
+        "position": "F",
+        "season": {
+          "pts": 3.9,
+          "reb": 2.9,
+          "ast": 0.7,
+          "min": 14
+        }
+      },
+      {
+        "number": 30,
+        "name": "Duke Shelton",
+        "position": "C/F",
+        "season": {
+          "pts": 6.9,
+          "reb": 4.2,
+          "ast": 0.5,
+          "min": 17
+        }
+      },
+      {
+        "number": 33,
+        "name": "Charlie Williams",
+        "position": "F",
+        "season": {
+          "pts": 3.2,
+          "reb": 1.1,
+          "ast": 0.4,
+          "min": 10
+        }
+      },
+      {
+        "number": 34,
+        "name": "Matthew Nicholson",
+        "position": "C",
+        "season": {
+          "pts": 2.6,
+          "reb": 3.3,
+          "ast": 0.4,
+          "min": 11
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "scope": "this-season",
+    "meetings": [
+      {
+        "date": "2026-11-22T16:00:00.000Z",
+        "competition_name": "SLB",
+        "home": false,
+        "venue_name": "National Basketball Performance Centre",
+        "lions": 96,
+        "opponent": 81
+      }
+    ]
+  },
+  "table": {
+    "competition_name": "SLB Championship",
+    "rows": [
+      {
+        "team": "London Lions",
+        "played": 14,
+        "won": 11,
+        "lost": 3,
+        "points": 22
+      },
+      {
+        "team": "Newcastle Eagles",
+        "played": 15,
+        "won": 10,
+        "lost": 5,
+        "points": 20
+      },
+      {
+        "team": "Liverpool Basketball",
+        "played": 14,
+        "won": 8,
+        "lost": 6,
+        "points": 16
+      },
+      {
+        "team": "Bristol Flyers",
+        "played": 14,
+        "won": 7,
+        "lost": 7,
+        "points": 14
+      },
+      {
+        "team": "Cheshire Phoenix",
+        "played": 14,
+        "won": 7,
+        "lost": 7,
+        "points": 14
+      },
+      {
+        "team": "Sheffield Sharks",
+        "played": 12,
+        "won": 6,
+        "lost": 6,
+        "points": 12
+      },
+      {
+        "team": "Manchester Basketball",
+        "played": 14,
+        "won": 6,
+        "lost": 8,
+        "points": 12
+      },
+      {
+        "team": "Leicester Riders",
+        "played": 14,
+        "won": 5,
+        "lost": 9,
+        "points": 10
+      },
+      {
+        "team": "Surrey 89ers",
+        "played": 12,
+        "won": 4,
+        "lost": 8,
+        "points": 8
+      },
+      {
+        "team": "Caledonia Gladiators",
+        "played": 13,
+        "won": 4,
+        "lost": 9,
+        "points": 8
+      }
+    ]
+  },
+  "next": [
+    {
+      "tipoff": "2026-12-20T14:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Surrey 89ers",
+      "home": false,
+      "venue_name": "Surrey Sports Park",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-23T19:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "U-BT Cluj-Napoca",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2026-12-29T16:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Turk Telekom Ankara",
+      "home": false,
+      "venue_name": "Ankara Spor Salonu",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2027-01-02T18:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Sheffield Sharks",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    }
+  ],
+  "data_sources": [
+    "gs-standings",
+    "gs-lions-roster",
+    "gs-opponent",
+    "gs-opponent-roster",
+    "gs-lions-stats",
+    "gs-opponent-stats",
+    "el-games",
+    "gs-schedule-49597",
+    "yt-lions"
+  ],
+  "sources": {
+    "gs-standings": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "SLB Championship standings",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/standings"
+    },
+    "gs-lions-roster": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions roster",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/roster"
+    },
+    "gs-opponent": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Manchester Basketball summary",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178234"
+    },
+    "gs-opponent-roster": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Manchester Basketball roster",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178234/roster"
+    },
+    "gs-lions-stats": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions player statistics",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/statistics"
+    },
+    "gs-opponent-stats": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Manchester Basketball player statistics",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178234/statistics"
+    },
+    "el-games": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup games",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+    },
+    "gs-schedule-49597": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions SLB Championship fixtures and results",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/schedule"
+    },
+    "club-1": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS PLAYERS BRING FESTIVE CHEER TO CHILDREN AND FAMILIES AT GREAT ORMOND STREET HOSPITAL",
+      "url": "https://www.thelondonlions.com/news/london-lions-players-bring-festive-cheer-to-children-and-families-at-great-ormond-street-hospital",
+      "published": "2026-12-16T12:00:00.000Z"
+    },
+    "club-2": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS SNATCH 89-88 ROAD WIN OVER FRANKFURT AS KENNEDY DELIVERS IN THE CLOSING SECONDS",
+      "url": "https://www.thelondonlions.com/news/london-lions-snatch-89-88-road-win-over-frankfurt-as-kennedy-delivers-in-the-closing-seconds",
+      "published": "2026-12-15T12:00:00.000Z"
+    },
+    "club-3": {
+      "publisher": "London Lions",
+      "title": "LIONS FALL 92–81 AT LIVERPOOL AS HOSTS’ LATE SHOOTING PROVES DECISIVE",
+      "url": "https://www.thelondonlions.com/news/lions-fall-92-81-at-liverpool-as-hosts-late-shooting-proves-decisive",
+      "published": "2026-12-13T12:00:00.000Z"
+    },
+    "club-4": {
+      "publisher": "London Lions",
+      "title": "LIONS FALL 72–66 AT NEWCASTLE DESPITE LATE COMEBACK ATTEMPT",
+      "url": "https://www.thelondonlions.com/news/lions-fall-72-66-at-newcastle-despite-late-comeback-attempt",
+      "published": "2026-12-12T12:00:00.000Z"
+    },
+    "hf-1": {
+      "publisher": "Hoopsfix",
+      "title": "SLB Top 10 Plays of Week 12: JJ White's back-to-back game-winners",
+      "url": "https://www.hoopsfix.com/p/slb-top-10-plays-week-12-2026-27",
+      "published": "2026-12-15T00:00:00.000Z"
+    },
+    "hf-2": {
+      "publisher": "Hoopsfix",
+      "title": "Hoopsfix Elite take the UK's best U23s to Paris for Le Clash",
+      "url": "https://www.hoopsfix.com/p/hoopsfix-elite-le-clash-paris-highlights",
+      "published": "2026-12-14T12:12:44.000Z"
+    },
+    "opp-1": {
+      "publisher": "Manchester Basketball",
+      "title": "Game Report: BC Kalev 88-80 MCR",
+      "url": "https://www.manchester.basketball/news/game-report-bc-kalev-88-80-mcr",
+      "published": "2026-12-15T12:00:00.000Z"
+    },
+    "opp-2": {
+      "publisher": "Manchester Basketball",
+      "title": "Game Report: MCR 89-94 Surrey 89ers",
+      "url": "https://www.manchester.basketball/news/game-report-mcr-89-94-surrey-89ers",
+      "published": "2026-12-13T12:00:00.000Z"
+    },
+    "opp-3": {
+      "publisher": "Manchester Basketball",
+      "title": "Game Report: MCR 88-65 Oakland Wolves",
+      "url": "https://www.manchester.basketball/news/game-report-mcr-88-65-oakland-wolves",
+      "published": "2026-12-13T12:00:00.000Z"
+    },
+    "opp-4": {
+      "publisher": "Manchester Basketball",
+      "title": "Key Information: Surrey 89ers",
+      "url": "https://www.manchester.basketball/news/key-information-surrey-89ers",
+      "published": "2026-12-11T12:00:00.000Z"
+    },
+    "gn-1": {
+      "publisher": "Flashscore.com",
+      "title": "Liverpool - London Lions 92-81",
+      "url": "https://www.flashscore.com/match/basketball/liverpool-SMATsK2F/london-lions-2L6k5Rg4/",
+      "published": "2026-12-13T19:34:47.000Z"
+    },
+    "gn-2": {
+      "publisher": "EuroLeague Basketball",
+      "title": "Skyliners Frankfurt v London Lions – Round 10, 2026–27",
+      "url": "https://www.euroleaguebasketball.com/en/games/2026-27/skyliners-frankfurt-london-lions/u2026/152",
+      "published": "2026-12-15T22:43:39.000Z"
+    },
+    "gn-3": {
+      "publisher": "East London Advertiser",
+      "title": "London Lions players bring gifts to children at Great Ormond Street",
+      "url": "https://www.eastlondonadvertiser.co.uk/news/26824891.london-lions-players-visit-children-great-ormond-street/",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    "gn-4": {
+      "publisher": "MaxPreps",
+      "title": "Manchester Basketball",
+      "url": "https://www.maxpreps.com/in/north-manchester/manchester-squires/basketball/",
+      "published": "2026-12-14T05:00:47.000Z"
+    },
+    "gn-5": {
+      "publisher": "MaxPreps",
+      "title": "Manchester Basketball Videos",
+      "url": "https://www.maxpreps.com/mi/manchester/manchester-flying-dutchmen/basketball/media/videos/?videoid=5215d9eb-c176-4f6e-85f9-50bd76f48191",
+      "published": "2026-12-15T05:24:13.000Z"
+    },
+    "yt-lions": {
+      "publisher": "YouTube",
+      "title": "London Lions channel feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBKv-7gkxC6kA-_yOB1JMiw"
+    }
+  }
+}
