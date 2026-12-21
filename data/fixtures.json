@@ -756,7 +756,7 @@
       "first_seen": "2026-10-22",
       "sequence": 1,
       "source_id": "genius:2882511",
-      "source_url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/match/2882511/preview",
+      "source_url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/match/2882511/boxscore",
       "opponent": "surrey-89ers",
       "opponent_name": "Surrey 89ers",
       "designated_home": false,
@@ -769,8 +769,11 @@
         "home_venue": false
       },
       "status": "scheduled",
-      "played": false,
-      "result": null,
+      "played": true,
+      "result": {
+        "lions": 69,
+        "opponent": 72
+      },
       "misses": 0,
       "home": false,
       "away": true,
