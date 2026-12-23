@@ -1,0 +1,728 @@
+{
+  "gathered_at": "2026-12-23T08:16:20.221Z",
+  "season_opener": false,
+  "fixture": {
+    "id": "eurocup-2026-27-0004",
+    "competition": "eurocup-2026-27",
+    "first_seen": "2026-10-22",
+    "sequence": 1,
+    "source_id": "euroleague:U2026_166",
+    "source_url": "https://www.euroleaguebasketball.net/eurocup/game-center/2026/166/",
+    "opponent": "u-bt-cluj-napoca",
+    "opponent_name": "U-BT Cluj-Napoca",
+    "designated_home": true,
+    "tipoff": "2026-12-23T19:30:00.000Z",
+    "venue": {
+      "key": "euroleague:AUW3",
+      "name": "Copper Box Arena",
+      "address": "Queen Elizabeth Olympic Park, London E20 3HB",
+      "in_london": true,
+      "home_venue": true
+    },
+    "status": "scheduled",
+    "played": false,
+    "result": null,
+    "misses": 0,
+    "home": true,
+    "away": false,
+    "venue_change": false,
+    "updated": "2026-10-22",
+    "competition_name": "EuroCup"
+  },
+  "lions": {
+    "name": "London Lions",
+    "record": {
+      "position": 3,
+      "won": 6,
+      "lost": 4
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Joel Scott",
+          "value": 14.1
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Joel Scott",
+          "value": 5.4
+        }
+      ],
+      "assists": [
+        {
+          "name": "Tarik Phillip",
+          "value": 3.9
+        }
+      ],
+      "steals": [
+        {
+          "name": "Tarik Phillip",
+          "value": 1.4
+        }
+      ],
+      "threes": [
+        {
+          "name": "Landrius Horton",
+          "made": 1.6,
+          "attempted": 5.5
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-20T14:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Surrey 89ers",
+        "home": false,
+        "for": 69,
+        "against": 72
+      },
+      {
+        "date": "2026-12-18T19:30:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Manchester Basketball",
+        "home": true,
+        "for": 87,
+        "against": 79
+      },
+      {
+        "date": "2026-12-15T18:30:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Skyliners Frankfurt",
+        "home": false,
+        "for": 89,
+        "against": 88
+      },
+      {
+        "date": "2026-12-13T16:00:00.000Z",
+        "competition_name": "SLB",
+        "opponent_name": "Liverpool Basketball",
+        "home": false,
+        "for": 81,
+        "against": 92
+      },
+      {
+        "date": "2026-12-08T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "La Laguna Tenerife",
+        "home": false,
+        "for": 69,
+        "against": 90
+      }
+    ],
+    "highlights": [
+      {
+        "title": "LIONS DEFEND HOME COURT AGAINST MANCHESTER IN SLB",
+        "url": "https://www.youtube.com/watch?v=VgcMi4QSFEc",
+        "published": "2026-12-18T22:41:46.000Z"
+      }
+    ],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Joel Scott",
+        "position": "F",
+        "season": {
+          "pts": 14.1,
+          "reb": 5.4,
+          "ast": 1.3,
+          "min": 30
+        }
+      },
+      {
+        "number": 2,
+        "name": "Maxwell Lewis III",
+        "position": "F",
+        "season": {
+          "pts": 9.5,
+          "reb": 2.9,
+          "ast": 1.3,
+          "min": 17
+        }
+      },
+      {
+        "number": 3,
+        "name": "Devante Jones",
+        "position": "G",
+        "season": {
+          "pts": 12.2,
+          "reb": 2.8,
+          "ast": 3.3,
+          "min": 23
+        }
+      },
+      {
+        "number": 6,
+        "name": "Mo Soluade",
+        "position": "G",
+        "season": {
+          "pts": 2.4,
+          "reb": 2,
+          "ast": 3.4,
+          "min": 17
+        }
+      },
+      {
+        "number": 7,
+        "name": "Joshua O'Garro",
+        "position": "F",
+        "season": {
+          "pts": 3.4,
+          "reb": 4.3,
+          "ast": 0.4,
+          "min": 18
+        }
+      },
+      {
+        "number": 8,
+        "name": "Emilis Zibuda",
+        "position": "F"
+      },
+      {
+        "number": 10,
+        "name": "Ethan Price",
+        "position": "F",
+        "season": {
+          "pts": 5.6,
+          "reb": 3,
+          "ast": 0.7,
+          "min": 15
+        }
+      },
+      {
+        "number": 13,
+        "name": "Jaden Shackelford",
+        "position": "G"
+      },
+      {
+        "number": 21,
+        "name": "Aaryn Rai",
+        "position": "F"
+      },
+      {
+        "number": 22,
+        "name": "Tarik Phillip",
+        "position": "G",
+        "season": {
+          "pts": 9,
+          "reb": 2.3,
+          "ast": 3.9,
+          "min": 22
+        }
+      },
+      {
+        "number": 23,
+        "name": "Landrius Horton",
+        "position": "G",
+        "season": {
+          "pts": 10.6,
+          "reb": 2.5,
+          "ast": 2.4,
+          "min": 27
+        }
+      },
+      {
+        "number": 31,
+        "name": "Deane Williams",
+        "position": "F",
+        "season": {
+          "pts": 5.2,
+          "reb": 3.8,
+          "ast": 0.8,
+          "min": 22
+        }
+      },
+      {
+        "number": 54,
+        "name": "Thomas Kennedy",
+        "position": "C",
+        "season": {
+          "pts": 11.8,
+          "reb": 5,
+          "ast": 0.8,
+          "min": 23
+        }
+      },
+      {
+        "number": 55,
+        "name": "Dominykas Grunkis",
+        "position": "G"
+      }
+    ]
+  },
+  "opponent": {
+    "name": "U-BT Cluj-Napoca",
+    "record": {
+      "position": 6,
+      "won": 4,
+      "lost": 6
+    },
+    "leaders": {
+      "points": [
+        {
+          "name": "Javonte Smart",
+          "value": 15
+        }
+      ],
+      "rebounds": [
+        {
+          "name": "Uros Plavsic",
+          "value": 8
+        }
+      ],
+      "assists": [
+        {
+          "name": "Javonte Smart",
+          "value": 3.2
+        }
+      ],
+      "steals": [
+        {
+          "name": "Uros Plavsic",
+          "value": 1
+        }
+      ],
+      "threes": [
+        {
+          "name": "Javonte Smart",
+          "made": 2.8,
+          "attempted": 8.4
+        }
+      ]
+    },
+    "results": [
+      {
+        "date": "2026-12-16T17:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Siauliai",
+        "home": true,
+        "for": 110,
+        "against": 98
+      },
+      {
+        "date": "2026-12-09T19:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Reyer Venice",
+        "home": false,
+        "for": 74,
+        "against": 100
+      },
+      {
+        "date": "2026-11-18T17:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Maxima Roma",
+        "home": true,
+        "for": 87,
+        "against": 79
+      },
+      {
+        "date": "2026-11-10T17:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "Turk Telekom Ankara",
+        "home": true,
+        "for": 81,
+        "against": 89
+      },
+      {
+        "date": "2026-11-05T20:00:00.000Z",
+        "competition_name": "EuroCup",
+        "opponent_name": "La Laguna Tenerife",
+        "home": false,
+        "for": 73,
+        "against": 113
+      }
+    ],
+    "highlights": [],
+    "roster": [
+      {
+        "number": 1,
+        "name": "Javonte Smart",
+        "position": "G",
+        "season": {
+          "pts": 15,
+          "reb": 3.5,
+          "ast": 3.2,
+          "min": 28
+        }
+      },
+      {
+        "number": 2,
+        "name": "Thomas Bernat",
+        "position": "G"
+      },
+      {
+        "number": 3,
+        "name": "Dusan Beslac",
+        "position": "F"
+      },
+      {
+        "number": 5,
+        "name": "Leland Walker",
+        "position": "G"
+      },
+      {
+        "number": 7,
+        "name": "Andrei Cepoi",
+        "position": "G"
+      },
+      {
+        "number": 8,
+        "name": "Jalyn Mc Creary",
+        "position": "F",
+        "season": {
+          "pts": 11.9,
+          "reb": 4.4,
+          "ast": 1.3,
+          "min": 25
+        }
+      },
+      {
+        "number": 11,
+        "name": "Alexandru Campean",
+        "position": "F"
+      },
+      {
+        "number": 12,
+        "name": "Ilimane Diop",
+        "position": "C"
+      },
+      {
+        "number": 13,
+        "name": "Christian Bishop",
+        "position": "C",
+        "season": {
+          "pts": 8.5,
+          "reb": 4.2,
+          "ast": 1.5,
+          "min": 19
+        }
+      },
+      {
+        "number": 21,
+        "name": "Malcolm Hill",
+        "position": "G",
+        "season": {
+          "pts": 10.5,
+          "reb": 2,
+          "ast": 1.1,
+          "min": 20
+        }
+      },
+      {
+        "number": 22,
+        "name": "Uros Plavsic",
+        "position": "C",
+        "season": {
+          "pts": 13.9,
+          "reb": 8,
+          "ast": 2.7,
+          "min": 24
+        }
+      },
+      {
+        "number": 24,
+        "name": "Bobe Nicolescu",
+        "position": "F",
+        "season": {
+          "pts": 2.2,
+          "reb": 1.3,
+          "ast": 0.3,
+          "min": 16
+        }
+      },
+      {
+        "number": 32,
+        "name": "Tudor Tancau",
+        "position": "C"
+      },
+      {
+        "number": 35,
+        "name": "Patrick Richard",
+        "position": "G",
+        "season": {
+          "pts": 2.9,
+          "reb": 1.4,
+          "ast": 0.2,
+          "min": 9
+        }
+      },
+      {
+        "number": 77,
+        "name": "Kristian Kullamae",
+        "position": "G",
+        "season": {
+          "pts": 9.8,
+          "reb": 2.3,
+          "ast": 2.3,
+          "min": 21
+        }
+      },
+      {
+        "number": 88,
+        "name": "Luca-Ionut Illes",
+        "position": "G",
+        "season": {
+          "pts": 0.3,
+          "reb": 1.3,
+          "ast": 1.3,
+          "min": 8
+        }
+      }
+    ]
+  },
+  "head_to_head": {
+    "scope": "this-season",
+    "meetings": [
+      {
+        "date": "2026-10-21T16:00:00.000Z",
+        "competition_name": "EuroCup",
+        "home": false,
+        "venue_name": "BT Arena",
+        "lions": 89,
+        "opponent": 72
+      }
+    ]
+  },
+  "table": {
+    "competition_name": "EuroCup group B",
+    "rows": [
+      {
+        "team": "La Laguna Tenerife",
+        "played": 10,
+        "won": 9,
+        "lost": 1
+      },
+      {
+        "team": "Reyer Venice",
+        "played": 10,
+        "won": 6,
+        "lost": 4
+      },
+      {
+        "team": "London Lions",
+        "played": 10,
+        "won": 6,
+        "lost": 4
+      },
+      {
+        "team": "Maxima Roma",
+        "played": 10,
+        "won": 5,
+        "lost": 5
+      },
+      {
+        "team": "Skyliners Frankfurt",
+        "played": 10,
+        "won": 4,
+        "lost": 6
+      },
+      {
+        "team": "U-BT Cluj-Napoca",
+        "played": 10,
+        "won": 4,
+        "lost": 6
+      },
+      {
+        "team": "Turk Telekom Ankara",
+        "played": 10,
+        "won": 3,
+        "lost": 7
+      },
+      {
+        "team": "Siauliai",
+        "played": 10,
+        "won": 3,
+        "lost": 7
+      }
+    ]
+  },
+  "next": [
+    {
+      "tipoff": "2026-12-29T16:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Turk Telekom Ankara",
+      "home": false,
+      "venue_name": "Ankara Spor Salonu",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2027-01-02T18:00:00.000Z",
+      "competition_name": "SLB",
+      "opponent_name": "Sheffield Sharks",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2027-01-05T19:30:00.000Z",
+      "competition_name": "EuroCup",
+      "opponent_name": "Maxima Roma",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    },
+    {
+      "tipoff": "2027-01-10T16:00:00.000Z",
+      "competition_name": "SLB Cup",
+      "opponent_name": "TBC",
+      "home": true,
+      "venue_name": "Copper Box Arena",
+      "venue_change": false
+    }
+  ],
+  "data_sources": [
+    "el-games",
+    "el-standings",
+    "el-stats",
+    "el-lions-roster",
+    "el-opponent-roster",
+    "gs-schedule-49597",
+    "yt-lions"
+  ],
+  "sources": {
+    "el-games": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup games",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+    },
+    "el-standings": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup standings after round 11",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/seasons/U2026/rounds/11/basicstandings"
+    },
+    "el-stats": {
+      "publisher": "EuroLeague",
+      "title": "EuroCup player statistics",
+      "url": "https://api-live.euroleague.net/v3/competitions/U/statistics/players/traditional?seasonMode=Single&seasonCode=U2026&statisticMode=PerGame&limit=1000"
+    },
+    "el-lions-roster": {
+      "publisher": "EuroLeague",
+      "title": "Lions roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/LLI/people"
+    },
+    "el-opponent-roster": {
+      "publisher": "EuroLeague",
+      "title": "U-BT Cluj-Napoca roster",
+      "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/clubs/CLU/people"
+    },
+    "gs-schedule-49597": {
+      "publisher": "Genius Sports (SLB)",
+      "title": "Lions SLB Championship fixtures and results",
+      "url": "https://hosted.dcd.shared.geniussports.com/SLB/en/competition/49597/team/178242/schedule"
+    },
+    "club-1": {
+      "publisher": "London Lions",
+      "title": "LIONS LET FOURTH-QUARTER LEAD SLIP IN ROAD DEFEAT TO SURREY",
+      "url": "https://www.thelondonlions.com/news/lions-let-fourth-quarter-lead-slip-in-road-defeat-to-surrey",
+      "published": "2026-12-20T12:00:00.000Z"
+    },
+    "club-2": {
+      "publisher": "London Lions",
+      "title": "LIONS HOLD OFF MANCHESTER TO SECURE 87–79 HOME WIN",
+      "url": "https://www.thelondonlions.com/news/lions-hold-off-manchester-to-secure-87-79-home-win",
+      "published": "2026-12-18T12:00:00.000Z"
+    },
+    "club-3": {
+      "publisher": "London Lions",
+      "title": "LONDON LIONS PLAYERS BRING FESTIVE CHEER TO CHILDREN AND FAMILIES AT GREAT ORMOND STREET HOSPITAL",
+      "url": "https://www.thelondonlions.com/news/london-lions-players-bring-festive-cheer-to-children-and-families-at-great-ormond-street-hospital",
+      "published": "2026-12-16T12:00:00.000Z"
+    },
+    "hf-1": {
+      "publisher": "Hoopsfix",
+      "title": "SLB Top 10 Plays of Week 13: Addison Patterson dunk takes number one",
+      "url": "https://www.hoopsfix.com/p/slb-top-10-plays-week-13-2026-27",
+      "published": "2026-12-22T15:09:51.000Z"
+    },
+    "nr-1": {
+      "publisher": "Newham Recorder",
+      "title": "London Lions players bring gifts to children at Great Ormond Street",
+      "url": "https://www.newhamrecorder.co.uk/news/26824891.london-lions-players-visit-children-great-ormond-street/?ref=rss",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    "gn-1": {
+      "publisher": "Sports Gazette",
+      "title": "The Lions bested Manchester in a tight matchup, in one of their last home games in 2026",
+      "url": "https://sportsgazette.co.uk/the-lions-bested-manchester-in-a-tight-matchup-in-one-of-their-last-home-games-in-2026/",
+      "published": "2026-12-22T12:41:20.000Z"
+    },
+    "gn-2": {
+      "publisher": "Caledonia Gladiators",
+      "title": "Gladiators Push London Lions All the Way in Road Defeat",
+      "url": "https://caledoniagladiators.com/gladiators-push-london-lions-all-the-way-in-road-defeat/",
+      "published": "2026-12-20T07:31:14.000Z"
+    },
+    "gn-3": {
+      "publisher": "Coinbase",
+      "title": "London Lions vs Surrey 89ers: Spread",
+      "url": "https://www.coinbase.com/predictions/event/KXSLBSPREAD-26DEC200900LIOSUR",
+      "published": "2026-12-20T07:06:00.000Z"
+    },
+    "gn-4": {
+      "publisher": "Sportsgambler",
+      "title": "London Lions vs Cluj-Napoca Prediction, Betting Tips & Odds | 23 Dec 2026",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/london-lions-vs-cluj-napoca-prediction-odds-2026-12-23/",
+      "published": "2026-12-23T01:09:33.000Z"
+    },
+    "gn-5": {
+      "publisher": "basketballsphere.com",
+      "title": "London Lions vs Cluj-Napoca Prediction & Odds: EuroCup, December 23, 2026",
+      "url": "https://basketballsphere.com/en/london-lions-vs-cluj-napoca-prediction-odds-eurocup-december-23-2026/",
+      "published": "2026-12-22T14:28:04.000Z"
+    },
+    "gn-6": {
+      "publisher": "Footboom",
+      "title": "Turk Telekom vs London Lions Prediction, Eurocup Dec 29",
+      "url": "https://www.footboom1.com/en/basketball/predictions/turk-telekom-london-lions-2026-12-29",
+      "published": "2026-12-22T23:39:09.000Z"
+    },
+    "gn-7": {
+      "publisher": "ABA League",
+      "title": "LIVE: Zadar - U-BT Cluj-Napoca",
+      "url": "https://www.aba-liga.com/news/55816/live-zadar-u-bt-cluj-napoca/",
+      "published": "2026-12-20T16:01:14.000Z"
+    },
+    "gn-8": {
+      "publisher": "Informat.ro",
+      "title": "Men's basketball: U-BT Cluj, a total spectacle in the EuroCup! The Transylvanians dream of qualifying for the knockout stages",
+      "url": "https://informat.ro/en/sport/u-bt-cluj-defeated-siauliai-110-98-in-the-eurocup-152655",
+      "published": "2026-12-17T05:14:59.000Z"
+    },
+    "gn-9": {
+      "publisher": "KarloBag.eu",
+      "title": "Turk Telekom vs Cluj-Napoca EuroCup tickets for a basketball night at Ankara Spor Salonu",
+      "url": "https://karlobag.eu/en/sports/news/turk-telekom-vs-cluj-napoca-eurocup-tickets-n62xn/",
+      "published": "2026-12-21T06:18:23.000Z"
+    },
+    "gn-10": {
+      "publisher": "ABA League",
+      "title": "U-BT Cluj-Napoca get payback over Zadar on the road in Višnjik thriller",
+      "url": "https://www.aba-liga.com/news/55816",
+      "published": "2026-12-20T16:01:14.000Z"
+    },
+    "gn-11": {
+      "publisher": "Informat.ro",
+      "title": "Men's basketball: U-BT Cluj-Napoca, victory in Zadar and revenge in the Adriatic League",
+      "url": "https://informat.ro/en/sport/u-bt-cluj-napoca-defeat-zadar-to-claim-revenge-in-the-adriatic-league-153076",
+      "published": "2026-12-21T05:34:45.000Z"
+    },
+    "gn-12": {
+      "publisher": "ABA League",
+      "title": "Round 12, Zadar - U-BT Cluj-Napoca, highlights",
+      "url": "https://www.aba-liga.com/news/55817/round-12-zadar-u-bt-cluj-napoca-highlights/",
+      "published": "2026-12-20T19:08:13.000Z"
+    },
+    "gn-13": {
+      "publisher": "KarloBag.eu",
+      "title": "Zadar vs Cluj 79-87: Kullamäe leads ABA League victory",
+      "url": "https://karlobag.eu/en/sports/cluj-defeats-zadar-in-the-aba-league-as-kristian-kullamae-scores-21-points-and-h-xccup/",
+      "published": "2026-12-20T18:25:45.000Z"
+    },
+    "yt-lions": {
+      "publisher": "YouTube",
+      "title": "London Lions channel feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBKv-7gkxC6kA-_yOB1JMiw"
+    }
+  }
+}
