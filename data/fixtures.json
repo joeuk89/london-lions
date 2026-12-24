@@ -799,8 +799,11 @@
         "home_venue": true
       },
       "status": "scheduled",
-      "played": false,
-      "result": null,
+      "played": true,
+      "result": {
+        "lions": 81,
+        "opponent": 79
+      },
       "misses": 0,
       "home": true,
       "away": false,
